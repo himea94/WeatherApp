@@ -1,0 +1,5 @@
+City,Country,Latitude,Longitude,Timezone,Temperature(°C),FeelsLike(°C),Humidity(%),WindSpeed(km/h),Condition,Precipitation(mm),CloudCover(%),Timestamp
+London,United Kingdom,51,5085,-0,1257,Europe/London,9,5,6,7,67,8,6,Partly cloudy,0,0,59,2026-04-14T01:07:27
+Rome,Italy,41,8919,12,5113,Europe/Rome,15,9,15,0,80,11,4,Overcast,0,0,100,2026-04-14T01:07:27
+Paris,France,48,8534,2,3488,Europe/Paris,8,7,7,3,87,3,8,Clear sky,0,0,5,2026-04-14T01:07:27
+Milan,Italy,45,4643,9,1895,Europe/Rome,13,4,12,9,88,6,2,Overcast,0,4,100,2026-04-14T01:07:27
